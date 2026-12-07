@@ -25,7 +25,7 @@
     "@libp2p/identify": "^4.1.19",
     "@libp2p/tcp": "^11.0.33",
     "@libp2p/websockets": "^10.1.26",
-    "helia": "^6.1.2",
+    "helia": "^7.2.0",
     "it-drain": "^3.0.12",
     "libp2p": "^3.5.2",
     "multiformats": "^13.4.2",
